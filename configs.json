@@ -1,0 +1,58 @@
+[
+  {
+    "id": "cfg-001",
+    "environment": "dev",
+    "version": "1.0.0",
+    "enabled": true,
+    "description": "Development feature toggle configuration"
+  },
+  {
+    "id": "cfg-002",
+    "environment": "staging",
+    "version": "2.1.3",
+    "enabled": false,
+    "description": ""
+  },
+  {
+    "id": "cfg-003",
+    "environment": "prod",
+    "version": "3.0.1",
+    "enabled": true,
+    "description": "Production reporting configuration"
+  },
+  {
+    "id": "cfg-004",
+    "environment": "qa",
+    "version": "1.4.0",
+    "enabled": true,
+    "description": "Invalid environment example"
+  },
+  {
+    "id": "cfg-005",
+    "environment": "dev",
+    "version": "1.5",
+    "enabled": true,
+    "description": "Invalid version example"
+  },
+  {
+    "id": "cfg-006",
+    "environment": "prod",
+    "version": "2.0.0",
+    "enabled": true,
+    "description": "   "
+  },
+  {
+    "id": "",
+    "environment": "staging",
+    "version": "2.2.0",
+    "enabled": false,
+    "description": "Missing id example"
+  },
+  {
+    "id": "cfg-008",
+    "environment": "sandbox",
+    "version": "v3.1",
+    "enabled": true,
+    "description": ""
+  }
+]
